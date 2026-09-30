@@ -81,6 +81,12 @@ GitHub source code repositories categorized by library type.
 | [Async-SQLite](https://github.com/endurodave/Async-SQLite) | C++ | An asynchronous SQLite thread-safe wrapper implemented using an asynchronous delegate library. |
 | [Async-DuckDB](https://github.com/endurodave/Async-DuckDB) | C++ | An asynchronous DuckDB thread-safe wrapper implemented using an asynchronous delegate library. |
 
+## Device Configuration
+
+| Repository | Language | Description |
+|------------|----------|-------------|
+| [device-params](https://github.com/DelegateMQ/device-params) | C++ | Typed device parameters with range checks, change notification, power-loss-safe persistence (flash, file, SQLite) and remote get/set using C++ delegates. |
+
 ## Automotive
 
 | Repository | Language | Description |
